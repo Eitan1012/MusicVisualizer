@@ -35,7 +35,6 @@ public partial class Form1 : Form
     {
         InitializeComponent();
         Text = "Music Visualizer";
-        Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
         Button openButton = new Button();
         openButton.Text = "Open MP3";
         openButton.SetBounds(20,20,150,40);
